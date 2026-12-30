@@ -18,6 +18,9 @@ A complete audio workstation in a single ~12 MB portable executable.
 `Windows · Rust · Tauri · React · WebAssembly · GPL-3.0`
 
 ### 🏷️ [Z-Tag](https://github.com/x-R0b0T-x/Z-Tag) · [Download](https://github.com/x-R0b0T-x/Z-Tag/releases/latest)
+
+<img src="https://raw.githubusercontent.com/x-R0b0T-x/Z-Tag/main/assets/screenshots/01-main-editor.png" width="700" alt="Z-Tag — multi-file tag editor">
+
 Audio tag, cover art & batch rename editor, one right-click away in Explorer.
 - 24 audio formats · 825-genre instant autocomplete
 - Fullscreen cover search (Apple Music, Deezer, MusicBrainz) + offline PNG optimizer
@@ -26,6 +29,9 @@ Audio tag, cover art & batch rename editor, one right-click away in Explorer.
 `Windows · Rust · Tauri · GPL-3.0`
 
 ### 🔄 [Z-Converter](https://github.com/x-R0b0T-x/Z-Converter) · [Download](https://github.com/x-R0b0T-x/Z-Converter/releases/latest)
+
+<img src="https://raw.githubusercontent.com/x-R0b0T-x/Z-Converter/main/assets/screenshots/01-main-converter.png" width="700" alt="Z-Converter — audio format converter">
+
 Fast, clean audio conversion with zero DSP bloat. Companion to Z-Tag.
 - 24 input formats → 9 output formats (FLAC, WAV, MP3, M4A, ALAC, AIFF, OGG, Opus, WavPack)
 - Tags & cover art preserved · high-precision resampling · multi-core batch conversion
@@ -34,6 +40,9 @@ Fast, clean audio conversion with zero DSP bloat. Companion to Z-Tag.
 `Windows · Rust · Tauri · FFmpeg · GPL-3.0`
 
 ### 📰 [Z-RSS](https://github.com/x-R0b0T-x/Z-RSS) · [Download](https://github.com/x-R0b0T-x/Z-RSS/releases/latest)
+
+<img src="https://raw.githubusercontent.com/x-R0b0T-x/Z-RSS/main/assets/screenshots/01-main.png" width="700" alt="Z-RSS — lecteur RSS/Atom portable">
+
 A lightweight RSS/Atom reader, fully in French, portable on Windows & Linux.
 - Automatic OPML sync & backups · full keyboard navigation · fast favicons
 - French-language fork of [SnapRSS](https://github.com/masterrite/SnapRSS) — thanks to [@masterrite](https://github.com/masterrite) 🙏
