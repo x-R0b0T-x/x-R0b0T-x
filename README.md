@@ -1,66 +1,57 @@
-# Hi, I'm x-R0b0T-x
+# Hi, I'm x-R0b0T-x 👋
 
-**Software Developer | Audio Technology Enthusiast | Music Lover**
+**I build free & open-source audio tools — fast, portable, and private by design.**
 
-I'm passionate about technology, software development and music. I enjoy creating my own applications, exploring new ideas and finding ways to make software better, faster and easier to use.
+Rust + Tauri developer with a music obsession. Everything I ship runs 100% locally:
+no installers, no telemetry, no background services. Extract, run, make music.
 
-Most of my projects focus on practical tools for Windows, with an emphasis on portability, performance and a clean user experience. I like having control over what I build, from the underlying code to the smallest details of the interface.
+![Audio ToolZ — portable audio workstation](https://raw.githubusercontent.com/x-R0b0T-x/Audio-ToolZ/main/prez/v2/02-main-interface.webp)
 
-## My Projects
+## Projects
 
-### 🎛️ Audio ToolZ
+### 🎛️ [Audio ToolZ](https://github.com/x-R0b0T-x/Audio-ToolZ) · [Download](https://github.com/x-R0b0T-x/Audio-ToolZ/releases/latest)
+A complete audio workstation in a single ~12 MB portable executable.
+- Editing, sampling, mastering, vocal processing & restoration
+- 18 built-in DSP effects + modular mastering console with LUFS / True Peak metering
+- 10 languages · 100% offline audio processing
 
-A portable audio workstation bringing together audio editing, sampling, mastering, vocal processing and restoration tools.
+`Windows · Rust · Tauri · React · WebAssembly · GPL-3.0`
 
-- 18 built-in DSP effects and processors
-- Advanced mastering and vocal tools
-- Audio restoration and editing features
-- Available in 10 languages
-- Lightweight portable executable
+### 🏷️ [Z-Tag](https://github.com/x-R0b0T-x/Z-Tag) · [Download](https://github.com/x-R0b0T-x/Z-Tag/releases/latest)
+Audio tag, cover art & batch rename editor, one right-click away in Explorer.
+- 24 audio formats · 825-genre instant autocomplete
+- Fullscreen cover search (Apple Music, Deezer, MusicBrainz) + offline PNG optimizer
+- Native Windows 11/10 Explorer context menu & InfoTip tooltips
 
-[View Audio ToolZ](https://github.com/x-R0b0T-x/Audio-ToolZ)
+`Windows · Rust · Tauri · GPL-3.0`
 
-### 🏷️ Z-Tag
+### 🔄 [Z-Converter](https://github.com/x-R0b0T-x/Z-Converter) · [Download](https://github.com/x-R0b0T-x/Z-Converter/releases/latest)
+Fast, clean audio conversion with zero DSP bloat. Companion to Z-Tag.
+- 24 input formats → 9 output formats (FLAC, WAV, MP3, M4A, ALAC, AIFF, OGG, Opus, WavPack)
+- Tags & cover art preserved · high-precision resampling · multi-core batch conversion
+- Embedded FFmpeg, safe atomic overwrites, Explorer right-click integration
 
-A portable audio tag and cover art editor with batch renaming tools and native Windows Explorer integration.
+`Windows · Rust · Tauri · FFmpeg · GPL-3.0`
 
-[View Z-Tag](https://github.com/x-R0b0T-x/Z-Tag)
+### 📰 [Z-RSS](https://github.com/x-R0b0T-x/Z-RSS) · [Download](https://github.com/x-R0b0T-x/Z-RSS/releases/latest)
+A lightweight RSS/Atom reader, fully in French, portable on Windows & Linux.
+- Automatic OPML sync & backups · full keyboard navigation · fast favicons
+- French-language fork of [SnapRSS](https://github.com/masterrite/SnapRSS) — thanks to [@masterrite](https://github.com/masterrite) 🙏
 
-### 🔄 Z-Converter
+`Windows · Linux · Rust · Tauri · Apache-2.0`
 
-A lightweight audio converter supporting a wide range of formats, with a focus on speed, simplicity and metadata preservation.
+## Principles
 
-[View Z-Converter](https://github.com/x-R0b0T-x/Z-Converter)
+- **Portable first** — one folder, any drive, zero installation
+- **Local & private** — your audio never leaves your machine
+- **Performance matters** — lightweight binaries, real-time DSP, no Electron
+- **Useful over complex** — features that earn their place
 
-### 📰 Z-RSS
+## Stack
 
-A portable RSS and Atom feed reader for Windows and Linux.
+Rust · Tauri v2 · TypeScript · React · C++ / WebAssembly DSP · FFmpeg
 
-[View Z-RSS](https://github.com/x-R0b0T-x/Z-RSS)
+---
 
-## What Matters to Me
-
-I enjoy building software that does what it is supposed to do without getting in the user's way.
-
-I pay particular attention to:
-
-- Performance and resource usage
-- Portable applications that don't require complicated installation
-- Straightforward and pleasant interfaces
-- Useful features rather than unnecessary complexity
-- Privacy and local processing whenever possible
-
-## Technologies
-
-Rust · TypeScript · JavaScript · C++ · WebAssembly · Tauri · Audio DSP · FFmpeg
-
-## A Little More About Me
-
-Music has always been an important part of my world, and it naturally finds its way into many of the things I create.
-
-I enjoy experimenting, optimizing, solving technical problems and turning ideas into working software. There's always something new to learn or improve.
-
-## Links
-
-- [GitHub](https://github.com/x-R0b0T-x)
-- [Audio ToolZ Community on Telegram](https://t.me/Audio_ToolZ)
+⭐ If one of these tools saves you time, a star helps others find it.
+💬 Audio ToolZ community: [Telegram](https://t.me/Audio_ToolZ)
