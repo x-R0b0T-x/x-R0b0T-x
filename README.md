@@ -41,7 +41,7 @@ Fast, clean audio conversion with zero DSP bloat. Companion to Z-Tag.
 
 ### 📰 [Z-RSS](https://github.com/x-R0b0T-x/Z-RSS) · [Download](https://github.com/x-R0b0T-x/Z-RSS/releases/latest)
 
-<img src="https://raw.githubusercontent.com/x-R0b0T-x/Z-RSS/main/assets/screenshots/01-main.png" width="700" alt="Z-RSS — lecteur RSS/Atom portable">
+<img width="1317" height="691" alt="01-main" src="https://github.com/user-attachments/assets/afdd9e5a-de29-4e35-a0fe-adda35e18793" />
 
 A lightweight RSS/Atom reader, fully in French, portable on Windows & Linux.
 - Automatic OPML sync & backups · full keyboard navigation · fast favicons
