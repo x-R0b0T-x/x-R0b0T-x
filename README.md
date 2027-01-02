@@ -32,10 +32,10 @@ Fast, clean portable audio converter with zero DSP bloat. Companion to Z-Tag.
 
 <img src="https://raw.githubusercontent.com/x-R0b0T-x/Z-Player/main/assets/screenshots/02-playback-rife.png" width="700" alt="Z-Player 60/90/120 FPS GPU media player">
 
-Ultra-light portable Windows x64 media player (~10.7 MB) with real-time GPU frame interpolation.
-- Real-time 60 / 90 / 120+ FPS playback via RIFE v4.6 neural AI (Direct3D 11) and adaptive MEMC
-- Zero black bars (auto aspect-ratio fit), 60+ video & audio formats, multi-track MKV audio & subtitles (SRT, ASS/SSA, WebVTT, LRC)
-- On-demand auto-updating x64 FFmpeg & yt-dlp for YouTube/web playback, live Internet radio & audio visualizer (EN / FR)
+Ultra-light portable Windows x64 media player (**v2.0**, ~11.3 MB) with real-time GPU frame interpolation.
+- Native 60 / 90 / 120+ FPS playback via RIFE v4.6 neural AI (Direct3D 11) and adaptive MEMC, plus adaptive 1440p/4K/8K cache
+- Zero black bars, 60+ formats, CUE sheets, seamless 2.5 s audio crossfade, 10-band EQ, 7 accent themes & Mini-card compact mode
+- Universal multi-site page analyzer & downloader (YouTube MP4 H.265 + SponsorBlock, interactive WebView2 preview), live Internet radio & audio visualizer (EN / FR)
 
 `Windows · C++ · Direct3D 11 · RIFE v4.6 · FFmpeg · yt-dlp · MIT`
 
